@@ -1,0 +1,3 @@
+2026-05-08 22:59:11 | INFO     | bot.orders | Validated order request: OrderRequest(symbol='BTCUSDT', side='BUY', order_type='MARKET', quantity=Decimal('0.01'), price=None, stop_price=None, time_in_force='GTC')
+2026-05-08 22:59:11 | INFO     | bot.client | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2026-05-08 22:59:12 | INFO     | bot.client | Order response: {'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'sampleMarketOrder', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'type': 'MARKET', 'side': 'BUY'}
